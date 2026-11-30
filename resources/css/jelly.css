@@ -1459,6 +1459,16 @@ body:has(.dir-jelly)::before {
         max-width: 17rem;
     }
 
+    /* The art is too small here for a sticker to sit over the avatar without hiding the face, so keep them all on the rim */
+    .dir-jelly .jelly-sticker {
+        font-size: 0.9rem;
+    }
+
+    .dir-jelly .jelly-sticker--a { top: 2%; left: -4%; }
+    .dir-jelly .jelly-sticker--b { top: auto; bottom: -2%; right: -2%; }
+    .dir-jelly .jelly-sticker--c { bottom: auto; top: 4%; left: auto; right: -4%; transform: rotate(6deg); }
+    .dir-jelly .jelly-hero-art:hover .jelly-sticker--c { transform: rotate(12deg) translate(4px, -6px) scale(1.08); }
+
     .dir-jelly .jelly-videos {
         grid-template-columns: 1fr 1fr;
         gap: 0.9rem;
